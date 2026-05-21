@@ -1,0 +1,39 @@
+# Ignore compiled code
+*.o
+
+# Ignore output picture
+*.png
+
+# Ignore slurm outputs
+*.out
+
+# Ignore Fortran modules
+*.mod
+
+# Ignore netCDF output
+*.nc
+
+# Ignore netCDF output
+*.dat
+
+# Ignore xyz output
+*.xyz
+
+# Ignore pdfs
+*.pdf
+
+# Ignore svgs
+*.svg
+
+# Ignore executables
+*.exe
+
+# Ignore executable files
+*.run
+
+# Ignore text files
+*.txt
+
+# But not the license file
+!LICENSE.txt
+!requirements.txt
